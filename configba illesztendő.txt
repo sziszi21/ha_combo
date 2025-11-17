@@ -1,0 +1,11 @@
+logger:
+  default: info
+  logs:
+    custom_components.aaboard_combo: debug
+    
+aaboard_combo:
+  host: 192.168.99.100    # AABoard Combo IP-címe
+  output_port: 9001     # relé parancsok kimenő UDP portja
+  input_port: 1200      # bemenet jelzések fogadásának portja
+  name: "AABoard1"     # (Opcionális) Az entitások neveinek prefixe 
+  onewire_count: 0      #(Opcionális) A csatlakoztatott OneWire hőmérők száma
